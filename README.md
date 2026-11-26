@@ -1,24 +1,36 @@
+# EnanchedVariables Made By [BroRooze14 (BroRooze14_)](https://github.com/BroRooze14)
 
-> Open this page at [https://brorooze14.github.io/EnanchedVariables/](https://brorooze14.github.io/EnanchedVariables/)
+**A new way to store data in RAM for Microsoft MakeCode (micro:bit).**
 
-## Use as Extension
+EnanchedVariables is a custom MakeCode extension designed to provide an improved method for storing and managing variables in RAM on your micro:bit.
 
-This repository can be added as an **extension** in MakeCode.
+## What can be done with it:
+With the new variable system from this extension, you can manage variables dynamically while your code is running. For example, you can:
+* **Create** new variables
+* **Delete** existing variables
+* **Check** if a variable exists
+* **Return** a variable's value
 
-* open [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* click on **New Project**
-* click on **Extensions** under the gearwheel menu
-* search for **https://github.com/brorooze14/EnanchedVariables** and import
+## License
+See the [LICENSE](LICENSE) file or see:
+MIT License
 
-## Edit this project
+Copyright (c) 2026 BroRooze14
 
-To edit this repository in MakeCode.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-* open [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* click on **Import** then click on **Import URL**
-* paste **https://github.com/brorooze14/EnanchedVariables** and click import
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-#### Metadata (used for search, rendering)
-
-* for PXT/microbit
-<script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

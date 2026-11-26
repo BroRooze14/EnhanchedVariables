@@ -1,7 +1,7 @@
 /**
  * Track whether variables have been set in Blocks, JavaScript, or Python
  */
-//% color="#4C97FF" weight=100 icon="\uf187" block="Var Tracker"
+//% color="#4C97FF" weight=100 icon="\uf187" block="Variables+"
 namespace varTracker {
     let keys: string[] = []
     let values: any[] = []
