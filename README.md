@@ -1,8 +1,8 @@
-# EnanchedVariables Made By [BroRooze14 (BroRooze14_)](https://github.com/BroRooze14)
+# EnhanchedVariables Made By [BroRooze14 (BroRooze14_)](https://github.com/BroRooze14)
 
 **A new way to store data in RAM for Microsoft MakeCode (micro:bit).**
 
-EnanchedVariables is a custom MakeCode extension designed to provide an improved method for storing and managing variables in RAM on your micro:bit.
+EnhanchedVariables is a custom MakeCode extension designed to provide an improved method for storing and managing variables in RAM on your micro:bit.
 
 ## What can be done with it:
 With the new variable system from this extension, you can manage variables dynamically while your code is running. For example, you can:
